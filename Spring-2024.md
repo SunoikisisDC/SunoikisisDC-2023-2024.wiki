@@ -4,7 +4,15 @@
 
 Sessions start at 16:00 GMT = 17:00 CET and last up to 90 minutes.
 
-1. Thurs, January 11 (tba)
+1. Thurs, January 11, 2024 (tba)
+1. Thurs, January 18, 2024 (tba)
+1. Thurs, January 25, 2024 (tba)
+1. Thurs, February 8, 2024 (tba)
+1. Thurs, February 15, 2024 (tba)
+1. Thurs, February 22, 2024 (tba)
+1. Thurs, February 29, 2024 (tba)
+1. Thurs, March 7, 2024 (tba)
+1. Thurs, March 14, 2024 (tba)
 
 ***
 
