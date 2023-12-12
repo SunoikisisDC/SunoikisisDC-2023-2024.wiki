@@ -1,18 +1,18 @@
 # SunoikisisDC Digital Approaches to Cultural Heritage, Spring 2024
 
-**Convened by Gabriel Bodard and …**
+**Convened by Gabriel Bodard**
 
 Sessions start at 16:00 GMT = 17:00 CET and last up to 90 minutes.
 
-1. Thurs, January 11, 2024 (tba)
-1. Thurs, January 18, 2024 (tba)
-1. Thurs, January 25, 2024 (tba)
-1. Thurs, February 8, 2024 (tba)
-1. Thurs, February 15, 2024 (tba)
-1. Thurs, February 22, 2024 (tba)
-1. Thurs, February 29, 2024 (tba)
-1. Thurs, March 7, 2024 (tba)
-1. Thurs, March 14, 2024 (tba)
+1. **Thurs, Jan 11, 2024**  EpiDoc: Digital encoding of epigraphic text and object (Caroline Barron, Gabriel Bodard)
+1. **Thurs, Jan 18, 2024**  3D Imaging: From remote sensing to photogrammetry (Gabriel Bodard, Emlyn Dodd, Stephen Kay)
+1. **Thurs, Jan 25, 2024**  Gazetteers: Annotation and mapping (Chiara Palladino, Valeria Vitale)
+1. **Thurs, Feb 8, 2024**   Geographic Information Systems: From maps to analysis (Justin Colson, Rebecca Seifried)
+1. **Thurs, Feb 15, 2024**  Wikipedia & Wikidata: Collaboration and authority data (Monica Berti, Gabriel Bodard, Ilaria Bucci, Anne Hummell Chen)
+1. **Thurs, Feb 22, 2024**  Ethical Responsibilites and 3D Methods in Cultural Heritage (Gabriel Bodard, Paula Granados García, Tala Rahal, Andrea Wallace)
+1. **Thurs, Feb 29, 2024**  Publishing 3D: Virtual Reality and Sketchfab (Gabriel Bodard, Florence Felsheim)
+1. **Thurs, Mar 7, 2024**   3D Modelling: Archaeological reconstruction and 3D printing (Gabriel Bodard, Michael Donnay)
+1. **Thurs, Mar 14, 2024**  Linked Open Data: Digital collections (Paula Granados García & …)
 
 ***
 
