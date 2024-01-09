@@ -4,8 +4,8 @@
 
 Sessions start at 16:00 GMT = 17:00 CET and last up to 90 minutes.
 
-1. **Thurs, Jan 11, 2024**  EpiDoc: Digital encoding of epigraphic text and object (Gabriel Bodard, Martina Filosa, Nora White)
-1. **Thurs, Jan 18, 2024**  3D Imaging: From remote sensing to photogrammetry (Gabriel Bodard, Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida)
+1. **Thurs, Jan 11, 2024**  [EpiDoc: Digital encoding of epigraphic text and object](/1.-EpiDoc) (Gabriel Bodard, Martina Filosa, Nora White)
+1. **Thurs, Jan 18, 2024**  [3D Imaging: From remote sensing to photogrammetry](/2.-3D-Imaging) (Gabriel Bodard, Emlyn Dodd, Stephen Kay, Vera Moitinho de Almeida)
 1. **Thurs, Jan 25, 2024**  Gazetteers: Annotation and mapping (Chiara Palladino, Valeria Vitale)
 1. **Thurs, Feb 8, 2024**   Geographic Information Systems: From maps to analysis (Justin Colson, Rebecca Seifried)
 1. **Thurs, Feb 15, 2024**  Ethical Responsibilites and 3D Methods in Cultural Heritage (Gabriel Bodard, Paula Granados García, Tala Rahal, Andrea Wallace)
