@@ -12,7 +12,7 @@ Sessions start at 16:00 GMT = 17:00 CET and last up to 90 minutes.
 1. **Thurs, Feb 22, 2024**  [Wikipedia & Wikidata: Collaboration and authority data](6.-Wikidata) (Monica Berti, Gabriel Bodard, Ilaria Bucci, Anne Hummell Chen)
 1. **Thurs, Feb 29, 2024**  [Experiencing 3D: Virtual Reality and Sketchfab](7.-VR) (Gabriel Bodard, Florence Felsheim)
 1. **Thurs, Mar 7, 2024**   [3D Modelling: Archaeological reconstruction and 3D printing](8.-3D-Modelling) (Gabriel Bodard, Michael Donnay, Orly Lewis)
-1. **Thurs, Mar 14, 2024**  [Linked Open Data: Digital collections](9.-LOD) (Paula Granados García & …)
+1. **Thurs, Mar 14, 2024**  [Linked Open Data: Digital collections](9.-LOD) (Paula Granados García & Vera Moitinho-Almeida)
 
 ***
 
