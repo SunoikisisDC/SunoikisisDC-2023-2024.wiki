@@ -10,7 +10,7 @@ Sessions start at 16:00 BST = 17:00 CEST and last up to 90 minutes.
 1. **Mon, Apr 29, 2024**  [HTR and OCR from papyrus to codex](4.-HTR-OCR) (Maxime Guénette, Isabelle Marthot-Santaniello, John Pavlopoulos, Paraskevi Platanou)
 1. **Mon, May 6, 2024**  [Digital prosopography](5.-Prosopography) (James Baillie, Ekaterini Mitsiou)
 1. **Mon, May 13, 2024**  [Material context of text-bearing objects](6.-Material-Context) (Gabriel Bodard, Daria Elagina, Martina Filosa) 
-1. **Mon, May 27, 2024**  [Text visualisation and Voyant](7.-Text-Visualisation)
+1. **Mon, May 27, 2024**  [Text visualisation and Voyant tools](7.-Text-Visualisation)
 1. **Mon, Jun 3, 2024**  [The _Etymologika_ project](8.-Etymologika) (The _Etymologika_ team)
 1. **Mon, Jun 10, 2024**  [Treebanking and morphosyntactic annotation](9.-Treebanking) (Gabriel Bodard, Marja Vierros)
 1. **Mon, Jun 17, 2024**  [Handling of sigillographic data (XML, Machine Learning, Decision Trees)](10.-Sigillography) (John McEwan, Alessio Sopracasa)
