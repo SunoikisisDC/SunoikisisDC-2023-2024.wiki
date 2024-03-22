@@ -8,7 +8,7 @@ Sessions start at 16:00 BST = 17:00 CEST and last up to 90 minutes.
 1. **Mon, Apr 15, 2024**  [Text alignment](2.-Text-Alignment) (Megan Bushnell, Chiara Palladino)
 1. **Mon, Apr 22, 2024**  [_Suda On Line_ and the _Digital Suda_ projects](3.-Suda) (Monica Berti, Gabriel Bodard)
 1. **Mon, Apr 29, 2024**  [HTR and OCR from papyrus to codex](4.-HTR-OCR) (Maxime Guénette, Isabelle Marthot-Santaniello, John Pavlopoulos, Paraskevi Platanou)
-1. **Mon, May 6, 2024**  [Digital Prosopography](5.-Prosopography) (James Baillie, Ekaterini Mitsiou)
+1. **Mon, May 6, 2024**  [Digital prosopography](5.-Prosopography) (James Baillie, Ekaterini Mitsiou)
 1. **Mon, May 13, 2024**  [Material context of text-bearing objects](6.-Material-Context) (Gabriel Bodard, Daria Elagina, Martina Filosa) 
 1. **Mon, May 27, 2024**  [Text visualisation and Voyant](7.-Text-Visualisation)
 1. **Mon, Jun 3, 2024**  [The _Etymologika_ Project](8.-Etymologika) (The _Etymologika_ team)
