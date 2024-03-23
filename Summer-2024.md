@@ -12,7 +12,7 @@ Sessions start at 16:00 BST = 17:00 CEST and last up to 90 minutes.
 1. **Mon, May 13, 2024**  [Material context of text-bearing objects](6.-Material-Context) (Gabriel Bodard, Daria Elagina, Martina Filosa) 
 1. **Mon, May 27, 2024**  Text visualisation and Voyant tools. Refer to [Sunoikisis Digital Classics Fall 2021, Session 3: Text Analysis with Voyant Tools](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Analysis-with-Voyant)
 1. **Mon, Jun 3, 2024**  [The _Etymologika_ project](8.-Etymologika) (Daniel Deckers, Kajetan Dvoracek, Stefano Valente)
-1. **Mon, Jun 10, 2024**  [Treebanking and morphosyntactic annotation](9.-Treebanking) (Gabriel Bodard, Marja Vierros)
+1. **Mon, Jun 10, 2024**  [Treebanking and morphosyntactic annotation to study reception of ancient language and text](9.-Treebanking) (Gabriel Bodard, Marja Vierros)
 1. **Mon, Jun 17, 2024**  [Handling of sigillographic data (XML, Machine Learning, Decision Trees)](10.-Sigillography) (John McEwan, Alessio Sopracasa)
 1. **Mon, Jun 24, 2024**  [Arabic and Georgian sources for Byzantine and Medieval history](11.-Arabic-Georgian) (Nathan Gibson, Tamara Kalkhitashvili)
 
