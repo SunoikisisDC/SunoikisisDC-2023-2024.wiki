@@ -9,7 +9,7 @@ Sessions start at 16:00 BST = 17:00 CEST and last up to 90 minutes.
 1. **Mon, Apr 22, 2024**  [_Suda On Line_ and the _Digital Suda_ projects](3.-Suda) (Monica Berti, Gabriel Bodard)
 1. **Mon, Apr 29, 2024**  [HTR and OCR from papyrus to codex](4.-HTR-OCR) (Maxime Guénette, Isabelle Marthot-Santaniello, John Pavlopoulos, Paraskevi Platanou)
 1. **Mon, May 6, 2024**  [Digital prosopography](5.-Prosopography) (James Baillie, Ekaterini Mitsiou)
-1. **Mon, May 13, 2024**  [Material context of text-bearing objects](6.-Material-Context) (Gabriel Bodard, Daria Elagina, Martina Filosa) 
+1. **Mon, May 13, 2024**  [Material context of text-bearing objects](6.-Material-Context) (Daria Elagina, Martina Filosa) 
 1. **Mon, May 27, 2024**  Text visualisation and Voyant tools. Refer to [Sunoikisis Digital Classics Fall 2021, Session 3: Text Analysis with Voyant Tools](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Analysis-with-Voyant)
 1. **Mon, Jun 3, 2024**  [The _Etymologika_ project](8.-Etymologika) (Daniel Deckers, Kajetan Dvoracek, Stefano Valente)
 1. **Mon, Jun 10, 2024**  [Treebanking and morphosyntactic annotation to study reception of ancient language and text](9.-Treebanking) (Gabriel Bodard, Marja Vierros)
