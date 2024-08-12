@@ -21,6 +21,7 @@ Sessions start at 16:00 BST = 17:00 CEST and last up to 90 minutes.
 Individual session pages list bibliographies on each topic. For general, introductory readings on digital classics see the long list below (more recent works are likely to be more useful and relevant):
 
 * _Can’t Touch This: Digital Approaches to Materiality in Cultural Heritage_ (2023). Edited by Chiara Palladino, Gabriel Bodard. London: Ubiquity Press. Available: https://doi.org/10.5334/bcv.
+* _Capturing the Senses: Digital Methods for Sensory Archaeologies_ (2023). Edited by Eleanor Betts, Giacomo Landeschi. Quantitative Methods in the Humanities and Social Sciences. Springer Cham. Available: https://doi.org/10.1007/978-3-031-23133-9.
 * _Digital Editions of Historical Fragmentary Texts_ (2021). Edited by Monica Berti. Digital Classics Books, Band 5. Heidelberg: Propylaeum. Available: https://doi.org/10.11588/propylaeum.898
 * _Linked Ancient World Data: Practical Introductions_ (2020). Edited by Paul Dilley, Ryan Horne & Sarah Bond. _ISAW Papers_ 20. Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/20/
 * _DATAM: Digital Approaches to Teaching the Ancient Mediterranean_ (2020). Edited by Sebastian Heath. Digital Press Books 16. Available: https://doi.org/10.31356/dpb016.
